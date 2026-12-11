@@ -1,6 +1,8 @@
-# 留白 · 桌面摸鱼神器
+# 留白
 
-等编译的两分钟，够看几行小说。留白能把一本 TXT 小说缩成桌面上的一行字。把它拖到编辑器底部的空白处，按方向键翻页，下一段会出现在同一个位置。工作来了，按一下 Esc 就收起。
+**工作写满一屏，故事只占一行。**
+
+留白是一款假装在工作、实际在看小说的摸鱼神器。等编译的两分钟，把 TXT 小说缩成一行字，拖到编辑器底部的空白处。按一下方向键，故事就往前走一页。工作来了，按一下 Esc 收起。
 
 **[下载留白](https://github.com/haoxibo/leaveblank/releases/latest)** · [查看各平台版本](https://github.com/haoxibo/leaveblank/releases)
 
@@ -29,15 +31,18 @@
 
 | 设备 | 下载与安装 | 适合怎么用 |
 | --- | --- | --- |
-| Mac | Apple 芯片，macOS 13 或更高版本，下载 DMG | 透明单行阅读、菜单栏番茄钟、音乐和多设备续读 |
-| Windows | Windows 10 或 11，下载 Windows 安装包 | 本地 TXT、透明单行小窗、快捷键恢复和番茄钟 |
-| 安卓手机 | Android 8.0 或更高版本，下载 APK | 局域网续读、夜间阅读、自动翻页和朗读 |
-| iPhone | iOS 16 或更高版本，IPA 需自行签名安装 | 局域网续读、柔夜配色、书签、搜索和系统朗读 |
+| Mac | [下载 DMG](https://github.com/haoxibo/leaveblank/releases/download/v1.23.1/LeaveBlank-1.23.1-macOS-arm64.dmg)，适用于 Apple 芯片、macOS 13 或更高版本 | 透明单行阅读、菜单栏番茄钟、音乐和多设备续读 |
+| Windows | [下载 Setup.exe](https://github.com/haoxibo/leaveblank/releases/download/v1.23.1/LeaveBlank-1.0.0-Windows-Setup.exe)，适用于 Windows 10 / 11，需 .NET Framework 4.8 | 透明单行阅读、番茄钟，以及与 Mac、手机的局域网续读 |
+| 安卓手机 | [下载 APK](https://github.com/haoxibo/leaveblank/releases/download/v1.23.1/LeaveBlank-1.6.1-Android.apk)，适用于 Android 8.0 或更高版本 | 局域网续读、夜间阅读、自动翻页和朗读 |
+| iPhone | [下载待签名 IPA](https://github.com/haoxibo/leaveblank/releases/download/v1.23.1/LeaveBlank-1.1.1-iPhone-unsigned.ipa)，适用于 iOS 16 或更高版本，需自行签名 | 局域网续读、柔夜配色、书签、搜索和系统朗读 |
+
+在 Windows 上，打开书架，导入 TXT 后点「透明小窗」。按 Esc 隐藏，按 Ctrl + Alt + R 恢复。需要续读时，在「设备同步」粘贴 Mac 或手机的配对码。如果对方换了 IP，重新粘贴它的新配对码即可。
 
 ## 联系 YellowMouse
 
-想加一种小窗样式，或在哪一步卡住了？欢迎用微信告诉我。喜欢留白，也可以自愿用支付宝请我喝杯咖啡，收款码金额为 **¥9.90**。
+有问题或建议？扫码加我微信。也可以写信给我。[2603707074@qq.com](mailto:2603707074@qq.com)
 
-| 微信 · 联系作者 | 支付宝 · 自愿支持 |
+| 联系与建议 | 支持持续开发 |
 | :---: | :---: |
 | <a href="docs/images/wechat.jpg"><img src="docs/images/wechat.jpg" width="210" alt="YellowMouse 的微信好友二维码"></a> | <a href="docs/images/alipay.jpg"><img src="docs/images/alipay.jpg" width="210" alt="YellowMouse 的支付宝收款码，金额 9.90 元"></a> |
+| 微信 · YellowMouse | **请开发者喝杯咖啡**<br>如果留白陪你读过几页喜欢的书，欢迎请我喝杯咖啡。<br>支付宝 ¥9.90，自愿支持。 |
