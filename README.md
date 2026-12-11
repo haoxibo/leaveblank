@@ -2,9 +2,18 @@
 
 **工作写满一屏，故事只占一行。**
 
-留白是一款假装在工作、实际在看小说的摸鱼神器。等编译的两分钟，把 TXT 小说缩成一行字，拖到编辑器底部的空白处。按一下方向键，故事就往前走一页。工作来了，按一下 Esc 收起。
+留白是一款上班看 TXT 小说的摸鱼神器。等周报上传的工夫，把透明阅读小窗拖到文档的空白处。屏幕上还是那份周报，你已经读到「落款是明天，字迹是他的」。点一下小窗，方向键翻页，Esc 收起。
 
-**[下载留白](https://github.com/haoxibo/leaveblank/releases/latest)** · [查看各平台版本](https://github.com/haoxibo/leaveblank/releases)
+**[下载留白](https://github.com/haoxibo/leaveblank/releases/latest)** · [按设备选安装包](#选哪个版本)
+
+![桌面单行阅读操作示意。同一份周报上，第一步浮着一行小说，第二步按右方向键在原位读到下一句，第三步按 Esc 后只剩周报。](docs/images/reading-demo.png)
+
+| 你想做什么 | 留白怎么用 |
+| --- | --- |
+| **工位上，趁空读两句** | 在 Mac 或 Windows 导入自己的 TXT，打开单行小窗。拖正文换位置，拖边框调大小，选透明背景，再把字色调到适合眼前的文档。 |
+| **有人来讨论工作，马上收起** | 按 **Esc** 隐藏。想接着读，Mac 同时按住**左 Command 和右 Shift** 再松开，Windows 按 **Ctrl + Alt + R**。 |
+| **要写东西了，专注一会儿** | 在 Mac 菜单栏点小叶子，开一个番茄钟，给耳机配上溪水和晨鸟。时间一到，提示音和一句台词提醒你起身喝水。 |
+| **准备下班，把故事带走** | 电脑和已绑定的手机连上同一 Wi-Fi，打开留白，同步这本书读得最远的位置。出门后用手机离线接着读。 |
 
 ## 先在 Mac 上读一页
 
@@ -31,7 +40,7 @@
 
 | 设备 | 下载与安装 | 适合怎么用 |
 | --- | --- | --- |
-| Mac | [下载 DMG](https://github.com/haoxibo/leaveblank/releases/download/v1.23.1/LeaveBlank-1.23.1-macOS-arm64.dmg)，适用于 Apple 芯片、macOS 13 或更高版本 | 透明单行阅读、菜单栏番茄钟、音乐和多设备续读 |
+| Mac | [下载 DMG](https://github.com/haoxibo/leaveblank/releases/download/v1.23.2/LeaveBlank-1.23.2-macOS-arm64.dmg)，适用于 Apple 芯片、macOS 13 或更高版本 | 透明单行阅读、菜单栏番茄钟、音乐和多设备续读 |
 | Windows | [下载 Setup.exe](https://github.com/haoxibo/leaveblank/releases/download/v1.23.1/LeaveBlank-1.0.0-Windows-Setup.exe)，适用于 Windows 10 / 11，需 .NET Framework 4.8 | 透明单行阅读、番茄钟，以及与 Mac、手机的局域网续读 |
 | 安卓手机 | [下载 APK](https://github.com/haoxibo/leaveblank/releases/download/v1.23.1/LeaveBlank-1.6.1-Android.apk)，适用于 Android 8.0 或更高版本 | 局域网续读、夜间阅读、自动翻页和朗读 |
 | iPhone | [下载待签名 IPA](https://github.com/haoxibo/leaveblank/releases/download/v1.23.1/LeaveBlank-1.1.1-iPhone-unsigned.ipa)，适用于 iOS 16 或更高版本，需自行签名 | 局域网续读、柔夜配色、书签、搜索和系统朗读 |
@@ -40,7 +49,7 @@
 
 ## 联系 YellowMouse
 
-有问题或建议？扫码加我微信。也可以写信给我。[2603707074@qq.com](mailto:2603707074@qq.com)
+有问题或建议？在 Mac 主窗口左侧点「关于留白」，就能直接看到微信好友码、反馈邮箱和支付宝支持码。也可以写信给我。[2603707074@qq.com](mailto:2603707074@qq.com)
 
 | 联系与建议 | 支持持续开发 |
 | :---: | :---: |
