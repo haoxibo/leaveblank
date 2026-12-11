@@ -4,7 +4,7 @@
 
 留白是一款上班看 TXT 小说的摸鱼神器。它把书页缩成一扇透明小窗。你可以把它拖到屏幕上任意位置，给手头的工作留足地方，也给自己留一行故事。
 
-**[下载留白](https://github.com/haoxibo/leaveblank/releases/latest)** · [使用说明](docs/guide.md) · [按设备选安装包](#选哪个版本)
+**[下载留白](https://github.com/haoxibo/leaveblank/releases/latest)** · [使用说明](docs/guide.md) · [按设备选安装包](#选哪个版本) · [请作者喝杯咖啡](#联系-yellowmouse)
 
 ## 「随心输入」后面，怎么读到了萧炎？
 
